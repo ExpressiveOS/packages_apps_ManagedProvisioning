@@ -137,13 +137,13 @@
             android:name=".provisioning.ResetAndReturnDeviceActivity"
             android:excludeFromRecents="true"
             android:immersive="true"
-            android:theme="@style/SudThemeGlifV4.Light" />
+            android:theme="@style/SudThemeGlifV4.DayNight" />
 
         <activity
             android:name=".provisioning.ResetDeviceActivity"
             android:excludeFromRecents="true"
             android:immersive="true"
-            android:theme="@style/SudThemeGlifV4.Light" />
+            android:theme="@style/SudThemeGlifV4.DayNight" />
 
         <!--
             Nfc bump entry for device owner provisioning, protected by a permission so only the Nfc
@@ -331,7 +331,7 @@
             android:immersive="true"
             android:launchMode="singleTop"
             android:permission="android.permission.DISPATCH_PROVISIONING_MESSAGE"
-            android:theme="@style/SudThemeGlifV3.DayNight">
+            android:theme="@style/SudThemeGlifV4.DayNight">
             <intent-filter>
                 <action android:name="android.app.action.ESTABLISH_NETWORK_CONNECTION" />
                 <category android:name="android.intent.category.DEFAULT" />
